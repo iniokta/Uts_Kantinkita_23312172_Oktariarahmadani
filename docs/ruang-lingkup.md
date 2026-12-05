@@ -1,0 +1,2 @@
+daftar fitur utama sistem KantinKita seperti login kasir, melihat/mencari menu \& harga, membuat preorder \& memilih waktu ambil, melihat \& memperbarui status pesanan, mencatat transaksi \& menghitung total \& bukti bayar, mengelola menu \& stok (termasuk blokir menu habis), membatalkan pesanan sesuai aturan, riwayat transaksi/pesanan, laporan penjualan harian \& filter tanggal, serta pesan saat koneksi terputus.
+
